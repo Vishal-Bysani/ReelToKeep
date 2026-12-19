@@ -1,0 +1,7 @@
+gkeepapi
+gpsoauth
+yt-dlp
+google-genai
+faster-whisper
+python-dotenv
+ 
